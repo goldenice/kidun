@@ -4,6 +4,8 @@ A text adventure for young children, in pixel art. You play by building
 sentences: `give` the `berries` to the `frog`, or `geef` de `bessen` aan de `kikker`.
 In Dutch and English.
 
+**Play it: <https://goldenice.github.io/kidun/>** (published on every push to `master`)
+
 ```sh
 npm install
 npm run dev      # play at http://localhost:5173

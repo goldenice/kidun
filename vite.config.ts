@@ -1,4 +1,5 @@
 import { defineConfig } from 'vite';
 import { voicePlugin } from './tools/voice-plugin.ts';
 
-export default defineConfig({ plugins: [voicePlugin()] });
+// Relative paths, so the game also works in a subfolder like github.io/kidun/.
+export default defineConfig({ base: './', plugins: [voicePlugin()] });
