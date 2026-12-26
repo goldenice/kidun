@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="/icon.svg" />
+    <title>Kidun: record voices</title>
+    <script type="module" src="/src/record/main.ts"></script>
+  </head>
+  <body>
+    <header>
+      <h1>Record voices</h1>
+      <label>Language <select id="lang"></select></label>
+      <label>Voice <select id="who"></select></label>
+      <p id="count"></p>
+    </header>
+    <main>
+      <p id="speaker"></p>
+      <p id="line"></p>
+      <div id="meter"><div></div></div>
+      <p id="status" role="status"></p>
+      <div class="buttons">
+        <button id="previous">← Previous</button>
+        <button id="record">Record</button>
+        <button id="listen">Listen</button>
+        <button id="next">Next →</button>
+      </div>
+      <p class="keys"><kbd>Space</kbd> record and stop · <kbd>P</kbd> listen · <kbd>←</kbd> <kbd>→</kbd> other line · <button id="remove">Delete my recording</button></p>
+    </main>
+    <ol id="lines"></ol>
+  </body>
+</html>
